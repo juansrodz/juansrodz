@@ -12,5 +12,6 @@ Welcome to my Github! I am a Software Engineer with 4+ years of experience build
 - **Other:** Docker, Git, GitHub Actions, Confluence, ESLint, Prettier, Unity, Perforce, Agile/Scrum, Twilio
 
 ## 📫 Let's Connect
+- 🧑🏻‍💻 https://www.jsrodriguez.dev
 - 💼 https://www.linkedin.com/in/juansrodz/
 - 📧 juansrodz@gmail.com
